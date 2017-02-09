@@ -14,3 +14,6 @@ using ng-templates , the HTML which is injected get the values from the server
 using sightly
 Another link with simple input which has another template in order to show the two
 way data binding functionality that angular has.
+
+
+![component](C:\Users\1216257\Desktop\component.png)
